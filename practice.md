@@ -1,4 +1,4 @@
-\# Git Practice
+﻿# Git Practice
 
 
 
@@ -10,15 +10,15 @@ Collaboration plan: To be decided.
 
 
 
-\## Workflow
+## Workflow
 
 
 
-1\. Create a feature branch.
+1. Create a feature branch.
 
-2\. Commit meaningful changes.
+2. Commit meaningful changes.
 
-3\. Open a pull request and check the differences.
+3. Open a pull request and check the differences.
 
-4\. Merge the pull request and sync main.
+4. Merge the pull request and sync main.
 
